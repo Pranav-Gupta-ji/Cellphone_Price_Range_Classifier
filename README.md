@@ -183,10 +183,3 @@ For collaboration, improvements, or project extension:
 
 ---
 
-If you want, I can also generate:
-
-✅ `requirements.txt`
-✅ A GitHub-ready **project folder structure**
-✅ A nicer **cover image/banner** for the repository
-✅ A cleaned-up version of your notebook
-
