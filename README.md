@@ -1,7 +1,4 @@
-Here is a **clean, professional README.md** for your **Cellphone Price Range Classification** notebook.
-It is written in perfect GitHub style and is ready to upload.
 
----
 
 # 📘 **README.md — Cellphone Price Range Classification**
 
@@ -181,5 +178,6 @@ For collaboration, improvements, or project extension:
 **Pranav Gupta**
 *Data Scientist & ML Engineer*
 
----
+
+
 
